@@ -32,6 +32,13 @@
       html, body { height: 100%; background: #07070B; }
       body { overflow: hidden; margin: 0; }
       #root { display: flex; height: 100%; flex: 1; }
+      /* iPhone con Rumbo instalado en la pantalla de inicio: ahí "100%" mide la
+         pantalla MENOS la barra de arriba (la hora, la batería), así que la app
+         se quedaba corta y abajo salía un hueco negro bajo el menú. "100vh" y
+         "100dvh" sí miden la pantalla entera. (dvh, en el navegador normal,
+         además descuenta las barras de Safari cuando están a la vista.) */
+      @media all and (display-mode: standalone) { html, body { height: 100vh; } }
+      @supports (height: 100dvh) { html, body { height: 100dvh; } }
     </style>
   </head>
   <body>
