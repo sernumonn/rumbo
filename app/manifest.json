@@ -3,10 +3,11 @@
   "short_name": "Rumbo",
   "description": "Elige qué ver y Rumbo te monta el plan por días.",
   "lang": "es",
+  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
+  "orientation": "any",
   "background_color": "#07070B",
   "theme_color": "#07070B",
   "icons": [
